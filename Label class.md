@@ -1,4 +1,4 @@
-# Class - Label
+# Label class
 
 The most basic element, though not without some neat tricks.
 
