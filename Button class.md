@@ -1,7 +1,8 @@
 # Button class
 
-![A button](images/classes/Button.png)
 It's a button. You click on it. Things happen.
+<br><br>
+![A button](images/classes/Button.png)
 
 ## Parameters
 ### z, x, y, w, h, caption, func[, ...]

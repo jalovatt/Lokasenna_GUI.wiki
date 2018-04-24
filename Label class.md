@@ -1,6 +1,8 @@
 # Label class
 
 The most basic element, though not without some neat tricks.
+<br><br>
+![A label](images/classes/Label.png)
 
 ## Parameters
 ### z, x, y, caption[, shadow, font, color, bg]

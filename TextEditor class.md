@@ -6,6 +6,8 @@ Provides a multiline text editor.
 - Supports most common commands - copy, paste, selections,
 navigation, etc.
 - Does **not** support word wrapping yet, unfortunately.
+<br><br>
+![A text editor](images/classes/TextEditor.png)
 
 ## Parameters
 ### z, x, y, w, h[, text, caption, pad]

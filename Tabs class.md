@@ -1,6 +1,8 @@
 # Tabs class
 
 Provides a set of tabs that swap between different sets of z-layers, allowing for a tabbed view.
+<br><br>
+![Tabs](images/classes/Tabs.png)
 
 ## Parameters
 ### z, x, y, tab_w, tab_h, opts[, pad]

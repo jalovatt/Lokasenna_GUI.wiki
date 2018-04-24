@@ -2,12 +2,11 @@
 
 This class provides two separate, but very similar, element classes:
 
-#### Radio
-A list of radio buttons from which the user can select one.
+Radio | Checklist
+--- | ---
+![Radio buttons](images/classes/Radio.png) | ![A checklist](images/classes/Checklist.png)
 
-#### Checklist
-A list of check boxes from which the user can select all, one, some, or none.
-<br><br><br>
+
 Both classes take the same parameters on creation, and offer the same parameters afterward - their
 usage only differs when it comes to how their _:val()_ methods behave.
 

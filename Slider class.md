@@ -6,6 +6,9 @@ Provides a slider with one or more handles for the user to select values.
 - Ctrl+click for finer control
 - Doubleclick to reset it to its default value(s)
 
+<br><br>
+![A slider](images/classes/Slider.png)
+
 ## Parameters
 ### z, x, y, w, caption, min, max, steps, handles[, dir]
 

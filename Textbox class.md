@@ -5,6 +5,8 @@ Provides a single-line textbox.
 - Forces a monospace font, because it makes things _way_ easier.
 - Supports most common commands - copy, paste, selections,
 navigation, etc.
+<br><br>
+![A textbox](images/classes/Textbox.png)
 
 ## Parameters
 ### z, x, y, w, h[, caption, pad]

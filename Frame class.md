@@ -7,6 +7,9 @@ _Frame_ is also a good choice for scripts that want to display information in a 
 isn't covered by the other classes - just overwrite the frame's _:draw()_ method with
 your own code.
 
+<br><br>
+![A frame](images/classes/Frame.png)
+
 ## Parameters
 ### z, x, y, w, h[, shadow, fill, color, round]
 
