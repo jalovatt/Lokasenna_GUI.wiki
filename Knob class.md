@@ -6,6 +6,9 @@ I really hope we all know what a Knob is.
 - Ctrl+click for finer control
 - Doubleclick to reset it to its default value
 
+<br><br>
+![A knob](images/classes/Knob.png)
+
 ## Parameters
 ### z, x, y, w, caption, min, max, steps, default[, vals]
 
