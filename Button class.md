@@ -1,5 +1,6 @@
 # Button class
 
+![A button](images/classes/Button.png)
 It's a button. You click on it. Things happen.
 
 ## Parameters
