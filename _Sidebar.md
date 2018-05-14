@@ -1,9 +1,9 @@
 **1. Introduction**
-  * [1. 1.01 Getting started](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.01-Getting-started)
-  * [2. 1.02 Parts of a basic script](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.02-Parts-of-a-basic-script)
-  * [3. 1.03 How it works](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.03-How-it-works)
-  * [4. 1.04 Fonts and colors](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.04-Fonts-and-colors)
-  * [5. 1.05 Core functions](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.05-Core-functions)
+  * [1. Getting started](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.01-Getting-started)
+  * [2. Parts of a basic script](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.02-Parts-of-a-basic-script)
+  * [3. How it works](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.03-How-it-works)
+  * [4. Fonts and colors](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.04-Fonts-and-colors)
+  * [5. Core functions](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.05-Core-functions)
 
 
 **2. Classes**
@@ -22,5 +22,5 @@
 
 
 **3. Tools**
-  * [1. 3.01 Building a class](https://github.com/jalovatt/Lokasenna_GUI/wiki/3.01-Building-a-class)
+  * [1. Building a class](https://github.com/jalovatt/Lokasenna_GUI/wiki/3.01-Building-a-class)
 
