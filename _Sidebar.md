@@ -4,6 +4,7 @@
   * [3. How it works](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.03-How-it-works)
   * [4. Fonts and colors](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.04-Fonts-and-colors)
   * [5. Core functions](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.05-Core-functions)
+  * [6. Element methods](https://github.com/jalovatt/Lokasenna_GUI/wiki/1.06-Element-methods)
 
 
 **2. Classes**
