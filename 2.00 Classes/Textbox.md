@@ -26,6 +26,8 @@ navigation, etc.
     color           Text color
     font_a          Label font
     font_b          Text font
+    cap_pos         Position of the text box's label.
+                    "left", "right", "top", "bottom"
 
     focus           Boolean. Whether the textbox is "in focus" or not, allowing users to
                     type. This setting is automatically updated, so you shouldn't need to

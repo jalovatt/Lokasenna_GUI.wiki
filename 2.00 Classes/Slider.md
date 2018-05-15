@@ -93,3 +93,6 @@ Provides a slider with one or more handles for the user to select values.
 Returns a table of values for each handle, sorted from smallest to largest
 ### GUI.Val("my_slider", {8, 12, 16})
 Accepts a table of values for each handle, as above
+### Slider.init_handles()
+Recalculates the number of steps and resets the handles to their default positions. **Must** be 
+called after changing _inc_, _min_, or _max_.
