@@ -43,6 +43,7 @@ I really hope we all know what a Knob is.
     col_txt         Text color
     col_head        Knob head color
     col_body        Knob body color    
+    cap_x, cap_y    Offset values for the knob's caption.    
     output          Allows the value labels to be modified; accepts several different types:
                     
                     table       Replaces each value label with output[step], with the steps
