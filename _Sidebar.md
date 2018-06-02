@@ -20,6 +20,7 @@
   * [10. Tabs](https://github.com/jalovatt/Lokasenna_GUI/wiki/Tabs)
   * [11. Textbox](https://github.com/jalovatt/Lokasenna_GUI/wiki/Textbox)
   * [12. TextEditor](https://github.com/jalovatt/Lokasenna_GUI/wiki/TextEditor)
+  * [13. Window](https://github.com/jalovatt/Lokasenna_GUI/wiki/Window)
 
 
 **3. Tools**
