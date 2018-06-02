@@ -42,7 +42,8 @@ Provides a standard dropdown menu, with the usual separators and folders.
 
 ## Methods
 ### GUI.Val("my_menu")
-Returns the current menu option, numbered from 1. Numbering includes separators and submenus:
+Returns the current menu option, numbered from 1, along with the item's text. Numbering includes 
+separators and submenus:
 				
     New	            1
     --					
