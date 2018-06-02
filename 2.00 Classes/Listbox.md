@@ -19,7 +19,8 @@ Provides a scrolling list of options, from which the user can select one or more
     pad	            Padding between the label and the text editor
 
 ## Additional parameters
-    bg              Color to be drawn underneath the label. Defaults to "wnd_bg"
+    cap_bg          Color to be drawn underneath the label. Defaults to "wnd_bg"
+    bg              List background. Defaults to "elm_bg"
     shadow          Boolean. Draw a shadow beneath the label?
     color           Text color
     font_a          Caption font

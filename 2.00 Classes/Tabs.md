@@ -11,10 +11,10 @@ Provides a set of tabs that swap between different sets of z-layers, allowing fo
     z               Element depth, used for hiding and disabling layers. 1 is the highest.
     x, y            Coordinates of top-left corner
     tab_w, tab_h    Size of individual tabs
-    opts            Comma-separated string of tab names
+    opts            Comma-separated string, or a table, of tab names
 
 #### Optional
-    pad             Padding between tabs
+    pad             Padding between tabs. Defaults to 8.
 
 ## Additional parameters
     w, h            Overall width and height of the tab strip. These are determined

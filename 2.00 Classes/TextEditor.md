@@ -23,8 +23,9 @@ navigation, tab, backtab, etc.
     caption         Label shown to the left of the text editor
     pad             Padding between the label and the text editor
 
-## Additional parameters
-    bg              Color to be drawn underneath the label. Defaults to "wnd_bg"
+## Additional parameters     
+    cap_bg          Color to be drawn underneath the label. Defaults to "wnd_bg"
+    bg              Editor background. Defaults to "elm_bg"
     shadow          Boolean. Draw a shadow beneath the label?
     color           Text color
     font_a          Label font
