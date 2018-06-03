@@ -51,7 +51,7 @@ Right mouse button methods.
 ### onm_doubleclick
 ### onm_drag
 Middle mouse button equivalents of the above.
-### onwheel
+### onwheel(inc)
 Called when the mousewheel is scrolled over this element. Passes a positive integer if the wheel
 was scrolled up, and a negative integer if the wheel was scrolled down.
 ### ontype
@@ -68,8 +68,9 @@ makes any changes to an element's visual properties, or if an element's value is
 rather than via ```GUI.Val```.
 ### delete
 Deletes the element.
-### val
-Called automatically from ```GUI.Val```. Can be called directly if you want, I suppose.
+### val(newval)
+Gets or sets the element's value. Normally accessed via ```GUI.Val```, but can be called directly
+if you want, I suppose.
 ### Msg("property1", "property2", ...)
-For development/debugging purposes. Prints the specified properties to Reaper's console. If 
-called with no arguments, prints **all** of the Element's properties.
+For development/debugging purposes. Returns a string with the specified properties. If 
+called with no arguments, returns **all** of the Element's properties.
