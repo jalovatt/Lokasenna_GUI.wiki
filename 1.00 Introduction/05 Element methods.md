@@ -27,6 +27,10 @@ keyboard).
 ### ondelete
 Runs when an element is deleted, either automatically by _GUI_ if its _z_ has been set to _-1_, or 
 if a script calls ```my_element:delete()```.
+### onresize
+Runs for each element if the script window has been resized on a given update loop, allowing for
+elements that automatically redraw themselves to scale up and down with the window.
+
 
 ## Input methods
 ### onmouseover
