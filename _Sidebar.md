@@ -23,7 +23,7 @@
 
 
 **3. Core Functions**
-  * [1. Core functions](https://github.com/jalovatt/Lokasenna_GUI/wiki/01-Core-functions)
+  * [1. Element creation](https://github.com/jalovatt/Lokasenna_GUI/wiki/01-Element-creation)
   * [2. GUI variables](https://github.com/jalovatt/Lokasenna_GUI/wiki/02-GUI-variables)
   * [3. Script hooks](https://github.com/jalovatt/Lokasenna_GUI/wiki/03-Script-hooks)
   * [4. Table functions](https://github.com/jalovatt/Lokasenna_GUI/wiki/04-Table-functions)
