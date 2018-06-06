@@ -26,6 +26,8 @@ Provides a set of tabs that swap between different sets of z-layers, allowing fo
     col_tab_b       Inactive tab color. Defaults to "tab_bg"
     font_a          Active tab font. Defaults to 3.
     font_b          Inactive tab font. Defaults to 4.
+    fullwidth       Boolean. Extends the tab background to the right edge of the script window.
+                    Defaults to true.    
 
     state           The current tab. Numbered from left to right, starting at 1.
     

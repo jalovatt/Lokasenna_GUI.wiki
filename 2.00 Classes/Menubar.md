@@ -69,6 +69,8 @@ with each other; this would also work:
     col_txt         Color the menu titles
     col_bg          Color for the menu bar
     col_over        Color for the highlighted menu
+    fullwidth       Boolean. Extends the menubar to the right edge of the script window.
+                    Defaults to true.
     
 
 ## Methods
