@@ -43,7 +43,7 @@ containing the element tables described above is created:
         ...
     }
     
-And then the function is called with ```elms``` as an argument:
+And then the table is passed to our function:
 
     GUI.CreateElms(elements)
     
