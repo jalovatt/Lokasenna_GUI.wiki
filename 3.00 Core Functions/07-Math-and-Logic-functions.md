@@ -7,7 +7,7 @@ Rounds a number to the nearest integer.
     num         A number
     
 #### Optional
-places      How many decimal places to round to. Defaults to 0.
+    places      How many decimal places to round to. Defaults to 0.
     
 Returns a number.
 
@@ -16,7 +16,7 @@ Rounds a number to the nearest multiple of another.
 
 #### Required
     num         A number
-snap        Number to "snap" to multiples of.
+    snap        Number to "snap" to multiples of.
     
 Returns a number.
 
@@ -43,12 +43,12 @@ Returns a string.
 Converts an angle from polar coordinates to Cartesian.
 
 #### Required
-angle       An angle in radians. Omit Pi, i.e.  pi/4 -> 0.25
+    angle       An angle in radians. Omit Pi, i.e.  pi/4 -> 0.25
     radius      A number.
     
 #### Optional
     ox          Origin point. Defaults to 0, 0.
-oy
+    oy
 
 Returns _x, y_ relative to the origin.
 
@@ -57,7 +57,7 @@ Converts a point from Cartesian to polar coordinates.
 
 #### Required
     x           A point.
-y
+    y
     
 #### Optional
     ox          Origin point. Defaults to 0, 0.

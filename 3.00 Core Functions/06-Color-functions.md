@@ -15,7 +15,7 @@ Converts from _RGB_ (optionally _A_) to _HSV_. Arguments and returns are values 
     r, g, b     Color values from 0-1.
     
 #### Optional
-a           Alpha value from 0-1. Defaults to 1.
+    a           Alpha value from 0-1. Defaults to 1.
     
 Returns _H, S, V, A_ as values from 0-1.
 
@@ -36,7 +36,7 @@ them.
 
 #### Required
     col_a       Color tables: {R, G, B[, A]}, values from 0-1
-col_b
+    col_b
     pos         Position along the gradient from 0 (col_a) to 1 (col_b)
     
 Returns _R, G, B, A_ as values from 0-1.

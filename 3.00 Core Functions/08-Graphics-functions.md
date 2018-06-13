@@ -6,11 +6,11 @@ from an EEL example by _mwe_.
 
 #### Required
 
-x,y,w,h     Coordinates and dimensions of the roundrect
+    x,y,w,h     Coordinates and dimensions of the roundrect
     r           Radius of the corners
 
 #### Optional
-antialias   Boolean. Whether to antialias the corners. Defaults to true.
+    antialias   Boolean. Whether to antialias the corners. Defaults to true.
     fill        Boolean. Whether to fill in the roundrect.
     
 ### GUI.triangle(fill, x1, y1, x2, y2, x3, y3, ...)
@@ -40,4 +40,4 @@ Returns either a buffer number, or a table of buffer numbers: ```{1020,1021,1022
 Lets the GUI know that a given buffer, or buffers, are no longer in use.
 
 #### Required
-num         A buffer number, or a table of buffer numbers as above.
+    num         A buffer number, or a table of buffer numbers as above.
