@@ -1,4 +1,4 @@
-  * [Home](https://github.com/jalovatt/Lokasenna_GUI/wiki/Home.m)
+  * [Home](https://github.com/jalovatt/Lokasenna_GUI/wiki/Hom)
 **1. Introduction**
   * [1. Getting started](https://github.com/jalovatt/Lokasenna_GUI/wiki/01-Getting-started)
   * [2. Parts of a basic script](https://github.com/jalovatt/Lokasenna_GUI/wiki/02-Parts-of-a-basic-script)
