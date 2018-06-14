@@ -1,4 +1,4 @@
-  * [Home](https://github.com/jalovatt/Lokasenna_GUI/wiki/H)
+  * [Home](https://github.com/jalovatt/Lokasenna_GUI/wiki/Home)
 
 
 **1. Introduction**
