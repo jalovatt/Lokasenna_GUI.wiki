@@ -1,5 +1,4 @@
-# Script hooks
-_GUI_ provides several hooks for user functions, to be run at appropriate times as part of the
+_Lokasenna_GUI_ provides several hooks for user functions, to be run at appropriate times as part of the
 update loop. All of them are set the same way: ```GUI.func = my_func```
 
 ### GUI.func

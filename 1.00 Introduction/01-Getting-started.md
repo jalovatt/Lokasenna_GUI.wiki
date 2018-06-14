@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Installation
 Just download all of these files, or clone the repository, etc. Not much to it.
 

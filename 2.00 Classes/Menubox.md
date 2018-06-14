@@ -1,5 +1,3 @@
-# Menubox class
-
 Provides a standard dropdown menu, with the usual separators and folders.
 <br><br>
 ![A menubox](images/classes/Menubox.png)

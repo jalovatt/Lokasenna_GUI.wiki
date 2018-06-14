@@ -1,5 +1,3 @@
-# Table functions
-
 ### GUI.table_copy(source[, base])
 Copies the contents of one table to another, including metatables and subtables. 
 

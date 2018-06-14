@@ -1,5 +1,3 @@
-# Textbox class
-
 Provides a single-line textbox.
 
 - Forces a monospace font, because it makes things _way_ easier.

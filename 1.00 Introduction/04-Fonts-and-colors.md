@@ -1,4 +1,3 @@
-# Fonts and colors
 ## Fonts
 In the interest of making _Lokasenna_GUI_ as straightforward as possible, and since Reaper's API
 does the opposite, fonts are handled by way of presets. 

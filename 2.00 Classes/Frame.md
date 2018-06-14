@@ -1,5 +1,3 @@
-# Frame class
-
 This class draws a basic frame for visually organizing the other elements in your GUI. 
 It can also display text, wrapped to fit, for things like a Help or About screen.
   

@@ -1,5 +1,3 @@
-# Menubar class
-
 Ye olde menu bar. If you don't recognize this I'm not really sure how to help you.
 <br><br>
 ![A Menubar](images/classes/Menubar.png)

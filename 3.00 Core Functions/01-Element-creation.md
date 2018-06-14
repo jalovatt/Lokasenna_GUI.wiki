@@ -1,5 +1,3 @@
-# Element creation
-
 ### GUI.New(name, type, params...)
 Creates a new GUI element, overwriting any existing element of the same name. Can be used in two
 different ways:

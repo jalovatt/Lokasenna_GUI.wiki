@@ -1,5 +1,3 @@
-# Math and Logic functions
-
 ### GUI.round(num[, places])
 Rounds a number to the nearest integer.
 

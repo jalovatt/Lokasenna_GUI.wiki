@@ -1,5 +1,3 @@
-# TextEditor class
-
 Provides a multiline text editor.
 
 - Forces a monospace font, because it makes things _way_ easier.

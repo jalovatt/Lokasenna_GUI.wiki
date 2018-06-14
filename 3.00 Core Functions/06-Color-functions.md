@@ -1,5 +1,3 @@
-# Color functions
-
 ### GUI.hex2rgb(num)
 Converts a hex color to 8-bit RGB.
 

@@ -1,5 +1,3 @@
-# GUI Variables
-
 ### GUI.mouse.x, GUI.mouse.y
 Updated on every loop with the mouse coordinates, relative to the script window. Identical to
  ```gfx.mouse_x, gfx.mouse_y```.

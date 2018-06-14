@@ -1,5 +1,4 @@
-# Parts of a basic script
-### Calling the GUI library
+## Calling the GUI library
 First off, you're going to have run the GUI script and any classes you're planning to use. Lua
 doesn't care how you do it - _requires_, _loadfile_, copy/pasting the entire class file into your
 script... whatever works.
@@ -9,7 +8,7 @@ loadfile("Lokasenna_GUI/Classes/Class - Textbox.lua")()
 loadfile("Lokasenna_GUI/Classes/Class - Slider.lua")()
 loadfile("Lokasenna_GUI/Classes/Class - Button.lua")()
 ```
-### The script window and anchors
+## The script window and anchors
 Next you set up the script window. This doesn't **have** to be done now; just make sure
 the values are set prior to calling _GUI.Init_. These values are passed directly to _gfx.init_,
 but _GUI_ will hold on to them in case they're wanted later. For example, you might check to see
@@ -41,7 +40,7 @@ corner of the screen.
 ```
 In this case the _x_ and _y_ above are relative to the specified anchor oint.
 
-### Adding elements
+## Adding elements
 Create all of your GUI elements. Only one parameter, [_z_], is actually required - the rest are
 up to individual classes. See the individual class pages for their parameters.  
 ```lua
@@ -68,7 +67,7 @@ GUI.New("my_txtbox", "Textbox", 1, ref1.x, ref1.y + 48....
 ```
 Elements can created at run-time as well.
 
-### Communicating with your script
+## Communicating with your script
 Every element's state can be checked by name using _GUI.Val_. 
 ```lua
 local function set_track_name()
@@ -88,13 +87,13 @@ end
 Each class will accept/return its value in a particular format. Some of the more adventurous classes
 will even accept multiple value types and sort it out for themselves. See each element's Class page.
 
-### Opening the window
+## Opening the window
 ```lua
 GUI.Init()
 ```
 ...well that was underwhelming. To be fair, _Init_ does set up a lot of stuff under the hood.
 
-### User functions
+## User functions
 _Lokasenna_GUI_ includes two hooks for your own functions to be run as part of the main loop.
 
 ```GUI.func = my_function``` will be run on every update, or with a scheduled frequency (in seconds)
@@ -103,7 +102,7 @@ CPU-intensive.
 
 ```GUI.exit = save_my_data``` will be run when the script exits using _reaper.atexit_.
 
-### Starting the GUI
+## Starting the GUI
 ```lua
 GUI.Main()
 ```

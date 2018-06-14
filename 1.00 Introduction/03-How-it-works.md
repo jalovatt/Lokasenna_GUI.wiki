@@ -1,5 +1,3 @@
-# How It Works
-
 ## The main loop
 - All of the elements you create are stored in a table, _GUI.elms_. 
 - On each update cycle for the script, _GUI.Main_ gets the state of the mouse and keyboard and 

@@ -1,7 +1,3 @@
-# Building classes
-This page will hopefully provide all of the information you need to build your own classes 
-for use with Lokasenna_GUI.
-
 ## What is a class?
 Classes, in Lua, are really just tables that have been set up to reference a different table 
 in the event that they don't contain a requested value. That is:

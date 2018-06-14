@@ -1,5 +1,3 @@
-# Graphics functions
-
 ### GUI.roundrect(x, y, w, h, r[, antialias, fill])
 Draws a rounded rectangle. This function is an improved version of ```gfx.roundrect```, adapted 
 from an EEL example by _mwe_.

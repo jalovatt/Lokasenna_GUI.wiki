@@ -1,5 +1,3 @@
-# Element functions
-
 ### GUI.Val(elm_name[, newval])
 Gets or sets an element's value. It's preferred to access element values this way rather than 
 ```GUI.elms.my_element.retval = 5```, as many of classes will need to format their output or

@@ -1,5 +1,3 @@
-# Knob class
-
 I really hope we all know what a Knob is.  
 
 - Adjustable via mouse-drag or mousewheel

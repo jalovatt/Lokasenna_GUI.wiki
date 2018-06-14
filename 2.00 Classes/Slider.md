@@ -1,5 +1,3 @@
-# Slider class
-
 Provides a slider with one or more handles for the user to select values.
 
 - Adjustable via mouse-drag or mousewheel

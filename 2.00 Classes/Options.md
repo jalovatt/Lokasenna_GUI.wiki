@@ -1,5 +1,3 @@
-# Options class
-
 This class provides two separate, but very similar, element classes:
 
 Radio | Checklist

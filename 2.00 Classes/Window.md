@@ -1,5 +1,3 @@
-# Window class
-
 Allows scripts to open subwindow for preferences, dialog messages, etc.
 
 <br><br>

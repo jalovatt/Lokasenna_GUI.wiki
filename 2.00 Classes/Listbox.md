@@ -1,5 +1,3 @@
-# Listbox class
-
 Provides a scrolling list of options, from which the user can select one or more.
 <br><br>
 ![A listbox](images/classes/Listbox.png)

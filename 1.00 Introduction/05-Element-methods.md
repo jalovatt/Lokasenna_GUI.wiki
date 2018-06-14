@@ -1,5 +1,3 @@
-# Element methods
-
 All elements have the following methods available for scripts to work with. When overriding a 
 method, be aware of the whether or not the class is doing anything with it - if it is, you'll 
 have to include a call to the base class' method:
