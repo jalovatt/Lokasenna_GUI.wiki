@@ -1,11 +1,13 @@
 <br>
   * [Home](Home)
+
 **Introduction**
   * [1. Getting started](1.01-Getting-started)
   * [2. Parts of a basic script](1.02-Parts-of-a-basic-script)
   * [3. How it works](1.03-How-it-works)
   * [4. Fonts and colors](1.04-Fonts-and-colors)
   * [5. Element methods](1.05-Element-methods)
+
 **Elements**
   * [1. Button](2.00-Button)
   * [2. Frame](2.00-Frame)
@@ -20,6 +22,7 @@
   * [11. Textbox](2.00-Textbox)
   * [12. TextEditor](2.00-TextEditor)
   * [13. Window](2.00-Window)
+
 **Core functions**
   * [1. Element creation](3.01-Element-creation)
   * [2. GUI variables](3.02-GUI-variables)
@@ -30,6 +33,7 @@
   * [7. Math and Logic functions](3.07-Math-and-Logic-functions)
   * [8. Graphics functions](3.08-Graphics-functions)
   * [9. Element functions](3.09-Element-functions)
+
 **Additional documentation**
   * [1. Building a class](4.01-Building-a-class)
 <br>
