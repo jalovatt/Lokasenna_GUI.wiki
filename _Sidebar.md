@@ -37,6 +37,7 @@
 
 **Additional documentation**
   * [1. Building a class](4.01-Building-a-class)
+  * [2. Z layers](4.02-Z-layers)
 
 
 <br>
